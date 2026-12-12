@@ -1,3 +1,5 @@
+> Imported copy of [Mahmadabid/OpenPart](https://github.com/Mahmadabid/OpenPart) by Mahmadabid, kept for reference.
+
 # OpenPart
 
 > **A free, open-source partition manager for Windows.**  
